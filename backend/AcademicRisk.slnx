@@ -5,4 +5,7 @@
     <Project Path="src/AcademicRisk.Domain/AcademicRisk.Domain.csproj" />
     <Project Path="src/AcademicRisk.Infrastructure/AcademicRisk.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AcademicRisk.Tests/AcademicRisk.Tests.csproj" />
+  </Folder>
 </Solution>

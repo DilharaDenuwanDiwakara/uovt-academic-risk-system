@@ -18,4 +18,6 @@ export default defineConfig([
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
   },
+  { files: ['vite.config.js'], languageOptions: { globals: globals.node } },
+  { files: ['**/*.test.jsx'], languageOptions: { globals: globals.vitest } },
 ])

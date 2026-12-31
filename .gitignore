@@ -32,3 +32,9 @@ ml-service/artifacts/
 # IDE
 .idea/
 .vscode/
+
+# More local files
+*.xls
+*.xlsx
+.ruff_cache/
+TestResults/

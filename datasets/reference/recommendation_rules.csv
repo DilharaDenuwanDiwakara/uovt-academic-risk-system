@@ -1,0 +1,5 @@
+code,feature,operator,threshold,minimum_risk,priority,action,approved_by
+WEAK_RELATED,related_grade_mean,LessThan,2.3,Medium,1,Foundational revision sessions or supervised practical exercises for the related modules,SAMPLE ONLY
+REPEATED_FAILS,failed_module_count,AtLeast,2,Medium,2,Individual academic recovery consultation or peer-assisted learning,SAMPLE ONLY
+DECLINING_GPA,gpa_trend,LessThan,-0.3,Medium,3,Meeting with an academic advisor and a structured improvement plan,SAMPLE ONLY
+LOW_GPA,previous_cgpa,LessThan,2.3,High,4,Regular progress check-ins with the module lecturer,SAMPLE ONLY

@@ -1,19 +1,24 @@
-function App() {
+import { Navigate, Route, Routes } from 'react-router-dom'
+import DataPage from './features/data/DataPage.jsx'
+import InterventionsPage from './features/interventions/InterventionsPage.jsx'
+import PredictionsPage from './features/predictions/PredictionsPage.jsx'
+import StudentRiskPage from './features/predictions/StudentRiskPage.jsx'
+import Layout from './shared/Layout.jsx'
+import LoginPage from './shared/LoginPage.jsx'
+import { useAuth } from './shared/auth.js'
+
+export default function App() {
+  const { user } = useAuth()
+  if (!user) return <LoginPage />
   return (
-    <div className="min-h-screen bg-slate-100 flex items-center justify-center">
-      <div className="bg-white p-8 rounded-xl shadow-md">
-        <h1 className="text-2xl font-bold text-blue-700">
-          Academic Risk Prediction System
-        </h1>
-
-        <p className="mt-3 text-slate-600">React + JavaScript + Tailwind CSS</p>
-
-        <span className="mt-4 inline-block rounded-md bg-green-100 px-3 py-1 text-sm text-green-700">
-          Frontend Setup Successful
-        </span>
-      </div>
-    </div>
-  );
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/predictions" element={<PredictionsPage />} />
+        <Route path="/predictions/:id" element={<StudentRiskPage />} />
+        <Route path="/interventions" element={<InterventionsPage />} />
+        <Route path="/data" element={<DataPage />} />
+        <Route path="*" element={<Navigate to="/predictions" replace />} />
+      </Route>
+    </Routes>
+  )
 }
-
-export default App;

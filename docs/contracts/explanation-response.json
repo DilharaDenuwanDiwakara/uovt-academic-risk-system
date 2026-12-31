@@ -1,0 +1,12 @@
+{
+  "modelVersion": "synthetic-logreg-20260101000000",
+  "method": "linear-starter",
+  "outputSpace": "log_odds",
+  "baseValue": -1.5,
+  "outputValue": 0.5,
+  "contributions": [
+    { "feature": "previous_cgpa", "label": "Previous cumulative GPA", "value": 1.5, "contribution": 1.4 },
+    { "feature": "related_grade_mean", "label": "Average grade point in related modules", "value": 1.0, "contribution": 0.8 },
+    { "feature": "target_module", "label": "Upcoming module", "value": "IT304021", "contribution": -0.2 }
+  ]
+}

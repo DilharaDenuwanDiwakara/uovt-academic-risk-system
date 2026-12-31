@@ -1,0 +1,15 @@
+{
+  "modelVersion": "synthetic-logreg-20260101000000",
+  "features": {
+    "previous_cgpa": 1.5,
+    "last_semester_gpa": 1.0,
+    "gpa_trend": -1.0,
+    "failed_module_count": 1.0,
+    "pass_rate": 0.5,
+    "credits_completed": 3.0,
+    "semesters_completed": 2.0,
+    "related_grade_mean": 1.0,
+    "target_semester": 3.0,
+    "target_module": "IT304021"
+  }
+}
