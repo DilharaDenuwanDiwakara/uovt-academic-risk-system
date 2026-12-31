@@ -1,0 +1,46 @@
+{
+  "modelVersion": "synthetic-logreg-20260101000000",
+  "featureVersion": "features-v1",
+  "results": [
+    {
+      "studentKey": "SYN-2024-001",
+      "moduleCode": "IT304021",
+      "status": "Predicted",
+      "probability": 0.62,
+      "riskLevel": "High",
+      "reasons": [],
+      "features": {
+        "previous_cgpa": 1.5,
+        "last_semester_gpa": 1.0,
+        "gpa_trend": -1.0,
+        "failed_module_count": 1.0,
+        "pass_rate": 0.5,
+        "credits_completed": 3.0,
+        "semesters_completed": 2.0,
+        "related_grade_mean": 1.0,
+        "target_semester": 3.0,
+        "target_module": "IT304021"
+      }
+    },
+    {
+      "studentKey": "SYN-2025-001",
+      "moduleCode": "IT104021",
+      "status": "InsufficientEvidence",
+      "probability": null,
+      "riskLevel": null,
+      "reasons": ["No earlier graded results."],
+      "features": {
+        "previous_cgpa": null,
+        "last_semester_gpa": null,
+        "gpa_trend": null,
+        "failed_module_count": 0.0,
+        "pass_rate": null,
+        "credits_completed": 0.0,
+        "semesters_completed": 0.0,
+        "related_grade_mean": null,
+        "target_semester": 1.0,
+        "target_module": "IT104021"
+      }
+    }
+  ]
+}

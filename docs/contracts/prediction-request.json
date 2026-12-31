@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "studentKey": "SYN-2024-001",
+      "target": {
+        "code": "IT304021",
+        "semester": 3,
+        "credits": 3,
+        "period": "2025-1",
+        "relatedModuleCodes": ["IT204061", "IT204041"]
+      },
+      "history": [
+        { "moduleCode": "IT104021", "period": "2024-1", "credits": 3, "countsInGpa": true, "gradePoint": 2.0, "outcome": "Pass", "attempt": 1 },
+        { "moduleCode": "IT204061", "period": "2024-2", "credits": 3, "countsInGpa": true, "gradePoint": 1.0, "outcome": "Fail", "attempt": 1 },
+        { "moduleCode": "IT204041", "period": "2024-2", "credits": 3, "countsInGpa": true, "gradePoint": null, "outcome": "Incomplete", "attempt": 1 }
+      ]
+    },
+    {
+      "studentKey": "SYN-2025-001",
+      "target": { "code": "IT104021", "semester": 1, "credits": 3, "period": "2025-1", "relatedModuleCodes": [] },
+      "history": []
+    }
+  ]
+}

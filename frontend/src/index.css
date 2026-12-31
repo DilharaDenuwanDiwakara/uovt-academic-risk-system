@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+@theme {
+  --color-ink: #1c2430;
+  --color-muted: #5b6675;
+  --color-line: #dfe3e8;
+  --color-page: #f5f6f8;
+  --color-brand: #1f5f8b;
+  /* Chart colours: blue lowers the risk, red raises it. */
+  --color-lowers: #2a78d6;
+  --color-raises: #dc3c3d;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+}
